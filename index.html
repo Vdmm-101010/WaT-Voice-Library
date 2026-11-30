@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="WaT Voice Library — панель керування багатомовною бібліотекою аудіо.">
+  <title>WaT Voice Library</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./config.js"></script>
+  <script defer src="./assets/app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="ambient ambient-c"></div>
+  <div class="grain"></div>
+  <main id="authScreen" class="auth-screen">
+    <section class="auth-card glass-card">
+      <div class="brand-lockup">
+        <div class="brand-mark">W</div>
+        <div><div class="brand-name">WaT <span>Voice Library</span></div><div class="eyebrow">AUDIO WORKSPACE</div></div>
+      </div>
+      <div class="auth-intro">
+        <p class="eyebrow">PRIVATE WORKSPACE</p>
+        <h1>Голосова бібліотека<br><span>WaT</span></h1>
+        <p>Керуй словниковими записами, перевіряй голоси та готуй аудіо для мовних тренувань.</p>
+      </div>
+      <form id="authForm" class="auth-form">
+        <label>Email<input id="authEmail" type="email" autocomplete="username" placeholder="name@example.com" required></label>
+        <label>Пароль<input id="authPassword" type="password" autocomplete="current-password" minlength="8" placeholder="Не менше 8 символів" required></label>
+        <div class="auth-buttons"><button class="btn btn-primary" type="submit" id="signInBtn">Увійти</button><button class="btn btn-quiet" type="button" id="signUpBtn">Створити акаунт</button></div>
+      </form>
+      <p id="authMessage" class="form-message" aria-live="polite"></p>
+      <div class="security-note"><span class="status-dot"></span> Панель доступна лише авторизованому адміністратору. Реєстрація сама по собі не надає права керування.</div>
+    </section>
+    <footer class="auth-footer">WaT · Liquid Glass workspace <span>·</span> Preview</footer>
+  </main>
+
+  <div id="appShell" class="app-shell hidden">
+    <aside class="sidebar glass-panel">
+      <div class="brand-lockup sidebar-brand">
+        <div class="brand-mark">W</div>
+        <div><div class="brand-name">WaT <span>Voice Library</span></div><div class="eyebrow">AUDIO WORKSPACE</div></div>
+      </div>
+      <div class="sidebar-caption">WORKSPACE</div>
+      <nav class="nav-list" aria-label="Основна навігація">
+        <button class="nav-item active" data-page="overview"><span class="nav-icon">◫</span>Огляд</button>
+        <button class="nav-item" data-page="catalog"><span class="nav-icon">▤</span>Каталог слів</button>
+        <button class="nav-item" data-page="voices"><span class="nav-icon">◖))</span>Голосова студія</button>
+        <button class="nav-item" data-page="generate"><span class="nav-icon">✧</span>Генерація</button>
+        <button class="nav-item" data-page="storage"><span class="nav-icon">▧</span>Аудіосховище</button>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="sidebar-caption">SYSTEM</div>
+      <nav class="nav-list"><button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span>Налаштування</button></nav>
+      <div class="sidebar-bottom">
+        <div class="mini-account"><div class="avatar">W</div><div class="account-meta"><strong id="sideEmail">Account</strong><span>Admin workspace</span></div><button id="signOutBtn" class="icon-btn" title="Вийти" aria-label="Вийти">↗</button></div>
+        <div class="sidebar-version">WaT Voice Library <span>v1.0</span></div>
+      </div>
+    </aside>
+    <section class="main-column">
+      <header class="topbar glass-panel">
+        <div class="breadcrumb"><span>WaT</span><i>/</i><strong id="pageCrumb">Огляд</strong></div>
+        <div class="topbar-right"><span class="connection-pill"><span class="status-dot"></span><span id="connectionLabel">Підключення</span></span><button id="refreshBtn" class="icon-btn" aria-label="Оновити" title="Оновити">↻</button><div class="avatar avatar-small">W</div></div>
+      </header>
+      <main id="pageContent" class="page-content"><div class="loading-state"><div class="spinner"></div><span>Підключаю робочий простір…</span></div></main>
+    </section>
+  </div>
+  <div id="toastRoot" class="toast-root" aria-live="polite"></div>
+</body>
+</html>
