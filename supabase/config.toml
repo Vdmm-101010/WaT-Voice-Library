@@ -1,0 +1,7 @@
+project_id = "ulzcoscfzpseshxtiuml"
+
+[functions.wat-admin]
+verify_jwt = true
+
+[functions.wat-tts]
+verify_jwt = true
