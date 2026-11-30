@@ -17,7 +17,8 @@
     adminConfigured:false, adminError:"", dashboard:null,
     catalog:[], voices:[], audioCache:[], voiceSamples:[],
     selectedCatalog:new Set(), catalogFilter:{language:"all",status:"all",query:""},
-    generationLanguage:"sr", voiceLanguage:"sr", voiceForm:{}, previewUrl:"", busy:false
+    generationLanguage:"sr", voiceLanguage:"sr", voiceForm:{}, previewUrl:"", busy:false,
+    resendTimer:null, resendCooldownUntil:0
   };
 
   const $ = (selector, root=document) => root.querySelector(selector);
@@ -554,6 +555,21 @@
     }
   });
 
+  function startResendCooldown(seconds=60) {
+    state.resendCooldownUntil=Date.now()+seconds*1000;
+    const button=$("#resendEmailBtn");
+    if(!button) return;
+    button.disabled=true;
+    const update=()=>{
+      const left=Math.max(0,Math.ceil((state.resendCooldownUntil-Date.now())/1000));
+      button.textContent=left>0?("Повторно надіслати через "+left+" с"):"Надіслати лист підтвердження повторно";
+      button.disabled=left>0;
+      if(left>0) state.resendTimer=setTimeout(update,1000);
+    };
+    if(state.resendTimer) clearTimeout(state.resendTimer);
+    update();
+  }
+
   $("#signUpBtn").addEventListener("click",async()=>{
     const email=$("#authEmail").value.trim();
     const password=$("#authPassword").value;
@@ -569,10 +585,35 @@
         state.session=data.session;state.user=data.user;
         renderShell();await loadWorkspace();
       } else {
-        setAuthMessage("Акаунт створено. Перевір пошту та підтвердь адресу, після чого увійди.");
+        setAuthMessage("Акаунт уже створений. Підтверди email за посиланням у листі. Якщо листа немає, скористайся кнопкою нижче.");
+        startResendCooldown(60);
       }
     } catch(error) {setAuthMessage(error.message||"Не вдалося створити акаунт.",true);}
     finally {button.disabled=false;}
+  });
+
+  $("#resendEmailBtn").addEventListener("click",async()=>{
+    const email=$("#authEmail").value.trim();
+    if(!email) return setAuthMessage("Спочатку введи email у поле вище.",true);
+    if(Date.now()<state.resendCooldownUntil) return;
+    const button=$("#resendEmailBtn");
+    button.disabled=true;
+    setAuthMessage("Надсилаю запит на повторне підтвердження…");
+    try {
+      const {error}=await state.client.auth.resend({
+        type:"signup",
+        email,
+        options:{emailRedirectTo:window.location.href}
+      });
+      if(error) throw error;
+      setAuthMessage("Supabase прийняв запит на повторне надсилання. Перевір «Уся пошта», «Спам» і «Промоакції».");
+      startResendCooldown(60);
+    } catch(error) {
+      const message=error.message||"Не вдалося надіслати лист повторно.";
+      setAuthMessage(message,true);
+      const wait=Number(message.match(/after (\\d+) seconds?/i)?.[1]||60);
+      startResendCooldown(Math.min(120,Math.max(60,wait)));
+    }
   });
 
   $("#signOutBtn").addEventListener("click",async()=>{await state.client.auth.signOut();});
