@@ -1,0 +1,1080 @@
+[
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Zdravo",
+    "translation_uk": "Привіт",
+    "display_order": 1
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Dobar dan",
+    "translation_uk": "Добрий день",
+    "display_order": 2
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Dobro jutro",
+    "translation_uk": "Доброго ранку",
+    "display_order": 3
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Dobro veče",
+    "translation_uk": "Добрий вечір",
+    "display_order": 4
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Laku noć",
+    "translation_uk": "На добраніч",
+    "display_order": 5
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Hvala",
+    "translation_uk": "Дякую",
+    "display_order": 6
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Molim",
+    "translation_uk": "Будь ласка",
+    "display_order": 7
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Da",
+    "translation_uk": "Так",
+    "display_order": 8
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Ne",
+    "translation_uk": "Ні",
+    "display_order": 9
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Izvinite",
+    "translation_uk": "Перепрошую",
+    "display_order": 10
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Voda",
+    "translation_uk": "Вода",
+    "display_order": 11
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Hrana",
+    "translation_uk": "Їжа",
+    "display_order": 12
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Kuća",
+    "translation_uk": "Дім",
+    "display_order": 13
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Škola",
+    "translation_uk": "Школа",
+    "display_order": 14
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Knjiga",
+    "translation_uk": "Книга",
+    "display_order": 15
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Prijatelj",
+    "translation_uk": "Друг",
+    "display_order": 16
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Porodica",
+    "translation_uk": "Родина",
+    "display_order": 17
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Majka",
+    "translation_uk": "Мати",
+    "display_order": 18
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Otac",
+    "translation_uk": "Батько",
+    "display_order": 19
+  },
+  {
+    "language_code": "sr",
+    "item_type": "word",
+    "text": "Sutra",
+    "translation_uk": "Завтра",
+    "display_order": 20
+  },
+  {
+    "language_code": "sr",
+    "item_type": "example",
+    "text": "Danas učim srpski.",
+    "translation_uk": "Сьогодні я вивчаю сербську.",
+    "display_order": 21
+  },
+  {
+    "language_code": "sr",
+    "item_type": "example",
+    "text": "Gde je najbliža škola?",
+    "translation_uk": "Де найближча школа?",
+    "display_order": 22
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Прывітанне",
+    "translation_uk": "Привіт",
+    "display_order": 1
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Добры дзень",
+    "translation_uk": "Добрий день",
+    "display_order": 2
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Добрай раніцы",
+    "translation_uk": "Доброго ранку",
+    "display_order": 3
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Добры вечар",
+    "translation_uk": "Добрий вечір",
+    "display_order": 4
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Дабранач",
+    "translation_uk": "На добраніч",
+    "display_order": 5
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Дзякуй",
+    "translation_uk": "Дякую",
+    "display_order": 6
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Калі ласка",
+    "translation_uk": "Будь ласка",
+    "display_order": 7
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Так",
+    "translation_uk": "Так",
+    "display_order": 8
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Не",
+    "translation_uk": "Ні",
+    "display_order": 9
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Прабачце",
+    "translation_uk": "Перепрошую",
+    "display_order": 10
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Вада",
+    "translation_uk": "Вода",
+    "display_order": 11
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Ежа",
+    "translation_uk": "Їжа",
+    "display_order": 12
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Дом",
+    "translation_uk": "Дім",
+    "display_order": 13
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Школа",
+    "translation_uk": "Школа",
+    "display_order": 14
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Кніга",
+    "translation_uk": "Книга",
+    "display_order": 15
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Сябар",
+    "translation_uk": "Друг",
+    "display_order": 16
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Сям'я",
+    "translation_uk": "Сім'я",
+    "display_order": 17
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Маці",
+    "translation_uk": "Мати",
+    "display_order": 18
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Бацька",
+    "translation_uk": "Батько",
+    "display_order": 19
+  },
+  {
+    "language_code": "be",
+    "item_type": "word",
+    "text": "Заўтра",
+    "translation_uk": "Завтра",
+    "display_order": 20
+  },
+  {
+    "language_code": "be",
+    "item_type": "example",
+    "text": "Сёння я вывучаю беларускую мову.",
+    "translation_uk": "Сьогодні я вивчаю білоруську мову.",
+    "display_order": 21
+  },
+  {
+    "language_code": "be",
+    "item_type": "example",
+    "text": "Дзе знаходзіцца бліжэйшая школа?",
+    "translation_uk": "Де знаходиться найближча школа?",
+    "display_order": 22
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "こんにちは",
+    "translation_uk": "Привіт",
+    "display_order": 1
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "おはようございます",
+    "translation_uk": "Доброго ранку",
+    "display_order": 2
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "こんばんは",
+    "translation_uk": "Добрий вечір",
+    "display_order": 3
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "おやすみなさい",
+    "translation_uk": "На добраніч",
+    "display_order": 4
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "ありがとう",
+    "translation_uk": "Дякую",
+    "display_order": 5
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "お願いします",
+    "translation_uk": "Будь ласка",
+    "display_order": 6
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "はい",
+    "translation_uk": "Так",
+    "display_order": 7
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "いいえ",
+    "translation_uk": "Ні",
+    "display_order": 8
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "すみません",
+    "translation_uk": "Перепрошую",
+    "display_order": 9
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "水",
+    "translation_uk": "Вода",
+    "display_order": 10
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "食べ物",
+    "translation_uk": "Їжа",
+    "display_order": 11
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "家",
+    "translation_uk": "Дім",
+    "display_order": 12
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "学校",
+    "translation_uk": "Школа",
+    "display_order": 13
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "本",
+    "translation_uk": "Книга",
+    "display_order": 14
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "友達",
+    "translation_uk": "Друг",
+    "display_order": 15
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "家族",
+    "translation_uk": "Сім'я",
+    "display_order": 16
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "母",
+    "translation_uk": "Мати",
+    "display_order": 17
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "父",
+    "translation_uk": "Батько",
+    "display_order": 18
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "今日",
+    "translation_uk": "Сьогодні",
+    "display_order": 19
+  },
+  {
+    "language_code": "ja",
+    "item_type": "word",
+    "text": "明日",
+    "translation_uk": "Завтра",
+    "display_order": 20
+  },
+  {
+    "language_code": "ja",
+    "item_type": "example",
+    "text": "今日は日本語を勉強しています。",
+    "translation_uk": "Сьогодні я вивчаю японську.",
+    "display_order": 21
+  },
+  {
+    "language_code": "ja",
+    "item_type": "example",
+    "text": "学校はどこですか。",
+    "translation_uk": "Де знаходиться школа?",
+    "display_order": 22
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Hello",
+    "translation_uk": "Привіт",
+    "display_order": 1
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Good morning",
+    "translation_uk": "Доброго ранку",
+    "display_order": 2
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Good afternoon",
+    "translation_uk": "Добрий день",
+    "display_order": 3
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Good evening",
+    "translation_uk": "Добрий вечір",
+    "display_order": 4
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Good night",
+    "translation_uk": "На добраніч",
+    "display_order": 5
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Thank you",
+    "translation_uk": "Дякую",
+    "display_order": 6
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Please",
+    "translation_uk": "Будь ласка",
+    "display_order": 7
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Yes",
+    "translation_uk": "Так",
+    "display_order": 8
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "No",
+    "translation_uk": "Ні",
+    "display_order": 9
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Excuse me",
+    "translation_uk": "Перепрошую",
+    "display_order": 10
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Water",
+    "translation_uk": "Вода",
+    "display_order": 11
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Food",
+    "translation_uk": "Їжа",
+    "display_order": 12
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "House",
+    "translation_uk": "Дім",
+    "display_order": 13
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "School",
+    "translation_uk": "Школа",
+    "display_order": 14
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Book",
+    "translation_uk": "Книга",
+    "display_order": 15
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Friend",
+    "translation_uk": "Друг",
+    "display_order": 16
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Family",
+    "translation_uk": "Сім'я",
+    "display_order": 17
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Mother",
+    "translation_uk": "Мати",
+    "display_order": 18
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Father",
+    "translation_uk": "Батько",
+    "display_order": 19
+  },
+  {
+    "language_code": "en",
+    "item_type": "word",
+    "text": "Tomorrow",
+    "translation_uk": "Завтра",
+    "display_order": 20
+  },
+  {
+    "language_code": "en",
+    "item_type": "example",
+    "text": "I am learning English today.",
+    "translation_uk": "Сьогодні я вивчаю англійську.",
+    "display_order": 21
+  },
+  {
+    "language_code": "en",
+    "item_type": "example",
+    "text": "Where is the nearest school?",
+    "translation_uk": "Де найближча школа?",
+    "display_order": 22
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Hallo",
+    "translation_uk": "Привіт",
+    "display_order": 1
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Guten Morgen",
+    "translation_uk": "Доброго ранку",
+    "display_order": 2
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Guten Tag",
+    "translation_uk": "Добрий день",
+    "display_order": 3
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Guten Abend",
+    "translation_uk": "Добрий вечір",
+    "display_order": 4
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Gute Nacht",
+    "translation_uk": "На добраніч",
+    "display_order": 5
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Danke",
+    "translation_uk": "Дякую",
+    "display_order": 6
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Bitte",
+    "translation_uk": "Будь ласка",
+    "display_order": 7
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Ja",
+    "translation_uk": "Так",
+    "display_order": 8
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Nein",
+    "translation_uk": "Ні",
+    "display_order": 9
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Entschuldigung",
+    "translation_uk": "Перепрошую",
+    "display_order": 10
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Wasser",
+    "translation_uk": "Вода",
+    "display_order": 11
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Essen",
+    "translation_uk": "Їжа",
+    "display_order": 12
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Haus",
+    "translation_uk": "Дім",
+    "display_order": 13
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Schule",
+    "translation_uk": "Школа",
+    "display_order": 14
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Buch",
+    "translation_uk": "Книга",
+    "display_order": 15
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Freund",
+    "translation_uk": "Друг",
+    "display_order": 16
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Familie",
+    "translation_uk": "Сім'я",
+    "display_order": 17
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Mutter",
+    "translation_uk": "Мати",
+    "display_order": 18
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Vater",
+    "translation_uk": "Батько",
+    "display_order": 19
+  },
+  {
+    "language_code": "de",
+    "item_type": "word",
+    "text": "Morgen",
+    "translation_uk": "Завтра",
+    "display_order": 20
+  },
+  {
+    "language_code": "de",
+    "item_type": "example",
+    "text": "Heute lerne ich Deutsch.",
+    "translation_uk": "Сьогодні я вивчаю німецьку.",
+    "display_order": 21
+  },
+  {
+    "language_code": "de",
+    "item_type": "example",
+    "text": "Wo ist die nächste Schule?",
+    "translation_uk": "Де найближча школа?",
+    "display_order": 22
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Bonjour",
+    "translation_uk": "Добрий день",
+    "display_order": 1
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Salut",
+    "translation_uk": "Привіт",
+    "display_order": 2
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Bonsoir",
+    "translation_uk": "Добрий вечір",
+    "display_order": 3
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Bonne nuit",
+    "translation_uk": "На добраніч",
+    "display_order": 4
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Merci",
+    "translation_uk": "Дякую",
+    "display_order": 5
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "S'il vous plaît",
+    "translation_uk": "Будь ласка",
+    "display_order": 6
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Oui",
+    "translation_uk": "Так",
+    "display_order": 7
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Non",
+    "translation_uk": "Ні",
+    "display_order": 8
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Excusez-moi",
+    "translation_uk": "Перепрошую",
+    "display_order": 9
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Eau",
+    "translation_uk": "Вода",
+    "display_order": 10
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Nourriture",
+    "translation_uk": "Їжа",
+    "display_order": 11
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Maison",
+    "translation_uk": "Дім",
+    "display_order": 12
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "École",
+    "translation_uk": "Школа",
+    "display_order": 13
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Livre",
+    "translation_uk": "Книга",
+    "display_order": 14
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Ami",
+    "translation_uk": "Друг",
+    "display_order": 15
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Famille",
+    "translation_uk": "Сім'я",
+    "display_order": 16
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Mère",
+    "translation_uk": "Мати",
+    "display_order": 17
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Père",
+    "translation_uk": "Батько",
+    "display_order": 18
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Aujourd'hui",
+    "translation_uk": "Сьогодні",
+    "display_order": 19
+  },
+  {
+    "language_code": "fr",
+    "item_type": "word",
+    "text": "Demain",
+    "translation_uk": "Завтра",
+    "display_order": 20
+  },
+  {
+    "language_code": "fr",
+    "item_type": "example",
+    "text": "Aujourd'hui, j'apprends le français.",
+    "translation_uk": "Сьогодні я вивчаю французьку.",
+    "display_order": 21
+  },
+  {
+    "language_code": "fr",
+    "item_type": "example",
+    "text": "Où est l'école la plus proche ?",
+    "translation_uk": "Де найближча школа?",
+    "display_order": 22
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Hola",
+    "translation_uk": "Привіт",
+    "display_order": 1
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Buenos días",
+    "translation_uk": "Доброго ранку",
+    "display_order": 2
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Buenas tardes",
+    "translation_uk": "Добрий день",
+    "display_order": 3
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Buenas noches",
+    "translation_uk": "Добрий вечір / На добраніч",
+    "display_order": 4
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Gracias",
+    "translation_uk": "Дякую",
+    "display_order": 5
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Por favor",
+    "translation_uk": "Будь ласка",
+    "display_order": 6
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Sí",
+    "translation_uk": "Так",
+    "display_order": 7
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "No",
+    "translation_uk": "Ні",
+    "display_order": 8
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Perdón",
+    "translation_uk": "Перепрошую",
+    "display_order": 9
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Agua",
+    "translation_uk": "Вода",
+    "display_order": 10
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Comida",
+    "translation_uk": "Їжа",
+    "display_order": 11
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Casa",
+    "translation_uk": "Дім",
+    "display_order": 12
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Escuela",
+    "translation_uk": "Школа",
+    "display_order": 13
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Libro",
+    "translation_uk": "Книга",
+    "display_order": 14
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Amigo",
+    "translation_uk": "Друг",
+    "display_order": 15
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Familia",
+    "translation_uk": "Сім'я",
+    "display_order": 16
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Madre",
+    "translation_uk": "Мати",
+    "display_order": 17
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Padre",
+    "translation_uk": "Батько",
+    "display_order": 18
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Hoy",
+    "translation_uk": "Сьогодні",
+    "display_order": 19
+  },
+  {
+    "language_code": "es",
+    "item_type": "word",
+    "text": "Mañana",
+    "translation_uk": "Завтра",
+    "display_order": 20
+  },
+  {
+    "language_code": "es",
+    "item_type": "example",
+    "text": "Hoy estoy aprendiendo español.",
+    "translation_uk": "Сьогодні я вивчаю іспанську.",
+    "display_order": 21
+  },
+  {
+    "language_code": "es",
+    "item_type": "example",
+    "text": "¿Dónde está la escuela más cercana?",
+    "translation_uk": "Де найближча школа?",
+    "display_order": 22
+  }
+]
