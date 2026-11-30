@@ -30,6 +30,8 @@
         <label>Email<input id="authEmail" type="email" autocomplete="username" placeholder="name@example.com" required></label>
         <label>Пароль<input id="authPassword" type="password" autocomplete="current-password" minlength="8" placeholder="Не менше 8 символів" required></label>
         <div class="auth-buttons"><button class="btn btn-primary" type="submit" id="signInBtn">Увійти</button><button class="btn btn-quiet" type="button" id="signUpBtn">Створити акаунт</button></div>
+        <button class="btn btn-quiet btn-small resend-btn" type="button" id="resendEmailBtn">Надіслати лист підтвердження повторно</button>
+        <p class="field-help">Якщо лист не з'явився, перевір «Спам», «Промоакції» та «Уся пошта».</p>
       </form>
       <p id="authMessage" class="form-message" aria-live="polite"></p>
       <div class="security-note"><span class="status-dot"></span> Панель доступна лише авторизованому адміністратору. Реєстрація сама по собі не надає права керування.</div>
