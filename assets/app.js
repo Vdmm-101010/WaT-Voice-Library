@@ -462,9 +462,9 @@
   }
 
   document.addEventListener("click",async event=>{
-    const button=event.target.closest("[data-action]");
+    const button=event.target.closest("[data-action], .nav-item[data-page]");
     if(!button) return;
-    const action=button.dataset.action;
+    const action=button.dataset.action || "navigate";
     if(action==="navigate") {showPage(button.dataset.page);return;}
     if(action==="refresh") {await refreshWorkspace();return;}
     if(action==="copy-user-id") {
